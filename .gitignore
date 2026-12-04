@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Local inputs and search results
+.env
+.env.*
+/.qa-*/
+/tests/sweep-smoke-*/
+/private/
+/terms.json
+/rules.json
+/hits.txt
+/*ids.txt
+*.sqlite*
+*.jsonl
+*.jsonl.zst
