@@ -2,6 +2,8 @@
 
 # Local privacy sweep
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use these five scripts to look for text in selected files and review records I may want to remove. The scanner can search text files, compressed logs and SQLite tables. The prompt reader looks for user messages in local Claude Code and Codex histories. Each of the three scripts that changes records starts in preview mode.
 
 ## What I use
